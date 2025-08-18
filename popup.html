@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: Arial, sans-serif;
+    }
+    
+    .setting {
+      margin-bottom: 15px;
+    }
+    
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    
+    input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      border: 1px solid #ccc;
+      border-radius: 3px;
+    }
+    
+    input[type="checkbox"] {
+      margin-right: 8px;
+    }
+    
+    button {
+      background-color: #0084ff;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 4px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    
+    button:hover {
+      background-color: #0066cc;
+    }
+    
+    .status {
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 4px;
+      font-size: 12px;
+    }
+    
+    .status.success {
+      background-color: #d4edda;
+      color: #155724;
+      border: 1px solid #c3e6cb;
+    }
+  </style>
+</head>
+<body>
+  <h3>Blog Post Filter</h3>
+  
+  <div class="setting">
+    <label>
+      <input type="checkbox" id="enabled"> Enable filtering
+    </label>
+  </div>
+  
+  <div class="setting">
+    <label for="minReactions">Minimum reactions required:</label>
+    <input type="number" id="minReactions" min="0" max="999" value="3">
+  </div>
+  
+  <div class="setting">
+    <label>
+      <input type="checkbox" id="requireContent"> Require links or images
+    </label>
+  </div>
+  
+  <button id="save">Save Settings</button>
+  <button id="refresh">Refresh Page</button>
+  
+  <div id="status"></div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
