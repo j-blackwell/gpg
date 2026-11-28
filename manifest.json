@@ -3,22 +3,28 @@
   "name": "Blog Post Filter",
   "version": "1.0",
   "description": "Filters out blog posts with low reactions and no links/images",
-  
   "permissions": [
     "activeTab",
     "storage"
   ],
-  
   "content_scripts": [
     {
-      "matches": ["https://griffinpark.org/forums/threads/*"],
-      "js": ["content.js"],
+      "matches": [
+        "https://griffinpark.org/forums/threads/*"
+      ],
+      "js": [
+        "content.js"
+      ],
       "run_at": "document_end"
     }
   ],
-  
   "browser_action": {
     "default_popup": "popup.html",
     "default_title": "Blog Post Filter Settings"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "blog-post-filter@local"
+    }
   }
 }
